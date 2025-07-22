@@ -1,0 +1,21 @@
+{
+    "name": "pocketphp/pocket-error-log",
+    "description": "A simple error logging library for PocketPHP boilerplate",
+    "keywords": ["pocketphp", "error logging", "logging"],
+    "require": {
+        "php": ">=8.2"
+    },
+    "authors": [
+        {
+            "name": "Himanshu Nishad",
+            "homepage": "https://github.com/madfortech/PocketErrorLog.git"
+         }
+    ],
+    "version": "1.0.0-dev",
+    "autoload": {
+        "psr-4": {
+            "PocketErrorLog\\": "src/"
+        }
+    },
+    "minimum-stability": "dev"
+}
