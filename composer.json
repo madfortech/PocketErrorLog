@@ -11,11 +11,21 @@
             "homepage": "https://github.com/madfortech/PocketErrorLog.git"
          }
     ],
-    "version": "1.0.0-dev",
+    "version": "1.0.1-alpha",
     "autoload": {
         "psr-4": {
             "PocketErrorLog\\": "src/"
         }
     },
-    "minimum-stability": "dev"
+
+    "repositories": [
+    {
+      "type": "path",
+      "url": "C:/xampp/htdocs/PocketTesting"
+    }
+    ],
+    "minimum-stability": "dev",
+    "require-dev": {
+        "pocketphp/pocket-testing": "1.0.0-dev"
+    }
 }

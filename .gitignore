@@ -1,3 +1,21 @@
-vendor
+# Dependencies
+/vendor/
 composer.lock
-composer.phar
+
+# IDE & editor configs
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs (ignore everything inside storage/logs but keep folder)
+storage/logs/*
+!storage/logs/.gitignore
+
+# PHP error logs
+*.log
